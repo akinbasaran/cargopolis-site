@@ -1,7 +1,33 @@
 # cargopolisgame.com
 
-Cargopolis oyununun tanıtım sayfası (tek sayfa, GitHub Pages).
+Cargopolis oyununun tanıtım sitesi. GitHub Pages'te yayınlanıyor; `main` dalına yapılan her push birkaç dakika içinde yayına çıkar.
 
-- Oyun mağazalarda herkese açılınca `index.html` içindeki `LIVE` değerlerini `true` yap: düğmeler "Yakında" yerine Google Play / App Store'a gider.
-- Görseller ve yazı tipi `cargo-tycoon/assets` klasöründen kopyalandı. Paytone One yazı tipi OFL lisanslı (`fonts/OFL-PaytoneOne.txt`).
-- Gizlilik politikası ayrı depoda: https://akinbasaran.github.io/cargopolis-privacy/
+## Sayfalar
+
+- `index.html`: Türkçe sayfa (`/`).
+- `en/index.html`: İngilizce sayfa (`/en/`).
+- İki sayfanın metinleri ayrı ayrı yazıldı. Birinde bir metni değiştirirsen diğerinde de değiştir.
+- Ortak tasarım `style.css`, ortak davranış `site.js` dosyasında.
+- Tarayıcı dili Türkçe değilse Türkçe sayfanın üstünde İngilizce sayfayı öneren bir şerit çıkar. Kullanıcı başka sayfaya yönlendirilmez, çünkü Google'ın iki sayfayı da görebilmesi gerekiyor.
+
+## Oyun mağazalara çıkınca
+
+`site.js` içindeki `LIVE = { play: false, ios: false }` değerlerini `true` yap. "Yakında" etiketi kalkar ve düğmeler Google Play'e ve App Store'a gider.
+
+## Arama motorları (SEO)
+
+- Her sayfada şunlar var:
+  - başlık ve açıklama,
+  - `canonical` adresi,
+  - `hreflang` bağlantıları (tr, en, x-default = en),
+  - paylaşım kartı etiketleri (Open Graph, Twitter),
+  - schema.org yapılandırılmış verisi (WebSite, Organization, VideoGame/MobileApplication).
+- `sitemap.xml` ve `robots.txt` sitenin kök klasöründe.
+- Sayfa eklenir ya da çıkarılırsa `sitemap.xml` güncellenmeli. İçerik değişince `lastmod` tarihi de güncellenmeli.
+- Paylaşım görseli `img/og-image.jpg` (1200x630). Oyunun açılış görseli `assets/splash/scene.jpg` kırpılarak yapıldı.
+
+## Kaynaklar
+
+- Görseller ve yazı tipi `cargo-tycoon/assets` klasöründen kopyalandı.
+- Paytone One yazı tipi OFL lisanslı (`fonts/OFL-PaytoneOne.txt`).
+- Gizlilik politikası ayrı bir depoda: https://akinbasaran.github.io/cargopolis-privacy/

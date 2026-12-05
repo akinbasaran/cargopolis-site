@@ -3,131 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cargopolis — Mahalleden dünyaya kargo imparatorluğunu kur</title>
-<meta name="description" content="Cargopolis: küçük bir kargo şubesiyle başla, kurye tut, ilçe ilçe büyü ve ağını dünyaya yay. Android ve iPhone için ücretsiz tycoon oyunu.">
-<meta name="theme-color" content="#2a86e0">
-<link rel="icon" type="image/png" href="img/icon-64.png">
-<link rel="apple-touch-icon" href="img/icon-180.png">
+<title>Cargopolis: Kargo Şirketi Kur – Ücretsiz Kargo Tycoon Oyunu</title>
+<meta name="description" content="Cargopolis'te küçük bir kargo şubesiyle başla, kurye tut, şube aç; tırlar, trenler, gemiler ve uçaklarla kargo imparatorluğunu dünyaya yay. Android ve iPhone için ücretsiz.">
 <link rel="canonical" href="https://cargopolisgame.com/">
+<link rel="alternate" hreflang="tr" href="https://cargopolisgame.com/">
+<link rel="alternate" hreflang="en" href="https://cargopolisgame.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://cargopolisgame.com/en/">
+<meta name="theme-color" content="#2a86e0">
+<link rel="icon" type="image/png" href="/img/icon-64.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Cargopolis">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://cargopolisgame.com/">
-<meta property="og:title" content="Cargopolis — Mahalleden dünyaya kargo imparatorluğunu kur">
-<meta property="og:description" content="Kurye tut, şube aç, tırlar, trenler, gemiler ve uçaklarla kargo ağını dünyaya yay.">
-<meta property="og:image" content="https://cargopolisgame.com/img/icon-512.png">
-<meta name="twitter:card" content="summary">
-<style>
-@font-face{font-family:"Paytone One";src:url("fonts/PaytoneOne-Regular.ttf") format("truetype");font-display:swap}
-:root{--sky:#2a86e0;--sky-d:#175fb3;--navy:#1d2a3d;--gold:#ffc23a;--gold-d:#f08f0f;--cream:#fff7e6;--muted:#4b5b73}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--navy);background:#eef7ff;line-height:1.55;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-h1,h2,h3,.store b,.chip{font-family:"Paytone One",system-ui,sans-serif;font-weight:400;letter-spacing:.2px}
-a{color:inherit}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-
-/* top bar */
-.top{position:absolute;inset:0 0 auto 0;z-index:5}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:"Paytone One",sans-serif;font-size:20px}
-.brand img{width:38px;height:38px;border-radius:10px;border:2px solid rgba(255,255,255,.7)}
-.lang{background:rgba(255,255,255,.18);color:#fff;border:2px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 14px;font:700 14px/1 system-ui,sans-serif;cursor:pointer}
-.lang:hover{background:rgba(255,255,255,.3)}
-
-/* hero */
-.hero{position:relative;overflow:hidden;color:#fff;
-  background:
-    repeating-conic-gradient(from -4deg at 70% 38%,rgba(255,255,255,.08) 0 9deg,transparent 9deg 18deg),
-    linear-gradient(180deg,#1868c9 0%,#2a86e0 45%,#7cc7ff 100%)}
-.hero > .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:end;padding-top:96px}
-.hero-text{padding-bottom:84px}
-.logo{width:min(560px,100%);filter:drop-shadow(0 8px 0 rgba(13,40,80,.25))}
-.hero h1{font-size:clamp(26px,3.4vw,40px);line-height:1.15;margin:18px 0 12px;text-shadow:0 3px 0 rgba(13,40,80,.35)}
-.hero p.lead{font-size:clamp(16px,1.6vw,19px);max-width:540px;margin:0 0 26px;color:#f2f8ff}
-.free{margin:14px 0 0;font-weight:700;font-size:15px;color:#fff6d6}
-.phone{justify-self:center;width:min(330px,78vw);aspect-ratio:1080/2340;border:10px solid var(--navy);border-bottom:0;border-radius:44px 44px 0 0;overflow:hidden;background:#2a86e0;box-shadow:0 24px 60px rgba(8,30,70,.45);height:620px}
-.phone img{width:100%;height:auto}
-
-/* store buttons */
-.stores{display:flex;flex-wrap:wrap;gap:14px}
-.store{position:relative;display:inline-flex;align-items:center;gap:12px;min-width:200px;padding:10px 20px 10px 16px;border-radius:14px;background:#0b0f17;color:#fff;text-decoration:none;border:2px solid #0b0f17;box-shadow:0 5px 0 rgba(0,0,0,.35);transition:transform .12s ease,box-shadow .12s ease}
-.store:hover{transform:translateY(-2px);box-shadow:0 7px 0 rgba(0,0,0,.35)}
-.store svg{width:30px;height:30px;flex:none;fill:#fff}
-.store span{display:flex;flex-direction:column;line-height:1.1;text-align:left}
-.store small{font-size:12px;letter-spacing:.4px;opacity:.9}
-.store b{font-size:22px}
-.store.is-soon{cursor:default;opacity:.92}
-.store.is-soon:hover{transform:none;box-shadow:0 5px 0 rgba(0,0,0,.35)}
-.store .tag{position:absolute;top:-11px;right:-8px;background:var(--gold);color:var(--navy);font:800 11px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.5px;padding:5px 8px;border-radius:999px;border:2px solid var(--navy);display:none}
-.store.is-soon .tag{display:block}
-
-/* sections */
-section{padding:84px 0}
-.title{text-align:center;margin:0 auto 44px;max-width:700px}
-.title h2{font-size:clamp(26px,3.2vw,38px);line-height:1.2;margin:0 0 8px}
-.title p{margin:0;color:var(--muted);font-size:17px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{background:#fff;border:3px solid var(--navy);border-radius:24px;padding:22px 20px 24px;box-shadow:0 8px 0 rgba(29,42,61,.12)}
-.card .art{height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.card .art img{max-height:150px;width:auto;object-fit:contain}
-.card h3{font-size:21px;line-height:1.2;margin:0 0 8px}
-.card p{margin:0;color:var(--muted);font-size:15.5px}
-
-.journey{background:var(--cream);border-top:3px solid #f3dfb5;border-bottom:3px solid #f3dfb5}
-.path{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 8px;list-style:none;padding:0;margin:0}
-.chip{background:var(--sky);color:#fff;font-size:20px;padding:10px 20px;border-radius:999px;border:3px solid var(--navy);box-shadow:0 5px 0 var(--navy)}
-.path li:nth-child(odd) .chip{background:var(--gold);color:var(--navy)}
-.path li.last .chip{background:var(--navy);color:var(--gold)}
-.arrow{width:26px;height:26px;fill:var(--navy);opacity:.55}
-
-.cta{text-align:center;color:#fff;background:linear-gradient(180deg,#2a86e0,#175fb3)}
-.cta img.icon{width:112px;height:112px;border-radius:26px;margin:0 auto 18px;border:4px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.cta h2{font-size:clamp(26px,3.2vw,38px);margin:0 0 24px;text-shadow:0 3px 0 rgba(13,40,80,.35)}
-.cta .stores{justify-content:center}
-
-footer{background:var(--navy);color:#c9d6ea;font-size:14.5px;padding:28px 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:20px}
-footer a{color:#fff;text-decoration:none}
-footer a:hover{text-decoration:underline}
-
-@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:820px){
-  .hero > .wrap{grid-template-columns:1fr;text-align:center;padding-top:88px}
-  .hero-text{padding-bottom:12px}
-  .logo{margin:0 auto}
-  .hero p.lead{margin-left:auto;margin-right:auto}
-  .hero .stores{justify-content:center}
-  .phone{height:420px}
-  section{padding:64px 0}
+<meta property="og:title" content="Cargopolis: Kargo Şirketi Kur">
+<meta property="og:description" content="Kurye tut, şube aç; tırlar, trenler, gemiler ve uçaklarla kargo ağını mahalleden dünyaya yay. Ücretsiz mobil tycoon oyunu.">
+<meta property="og:image" content="https://cargopolisgame.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cargopolisgame.com/#website",
+      "url": "https://cargopolisgame.com/",
+      "name": "Cargopolis",
+      "inLanguage": ["tr", "en"],
+      "publisher": { "@id": "https://cargopolisgame.com/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cargopolisgame.com/#org",
+      "name": "Doktor Bilişim A.Ş.",
+      "url": "https://cargopolisgame.com/",
+      "logo": "https://cargopolisgame.com/img/icon-512.png"
+    },
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://cargopolisgame.com/#game",
+      "name": "Cargopolis",
+      "alternateName": ["Cargopolis: Kargo Şirketi", "Cargopolis: Cargo Tycoon"],
+      "url": "https://cargopolisgame.com/",
+      "image": "https://cargopolisgame.com/img/og-image.jpg",
+      "description": "Küçük bir kargo şubesiyle başla, kurye tut, şube aç; tırlar, trenler, gemiler ve uçaklarla kargo imparatorluğunu dünyaya yay.",
+      "genre": ["Simülasyon", "Tycoon"],
+      "gamePlatform": ["Android", "iOS"],
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "GameApplication",
+      "inLanguage": ["tr", "en"],
+      "publisher": { "@id": "https://cargopolisgame.com/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" }
+    }
+  ]
 }
-@media (max-width:520px){
-  .cards{grid-template-columns:1fr}
-  .store{min-width:0;flex:1 1 100%;justify-content:center}
-  .arrow{display:none}
-  .chip{font-size:17px;padding:8px 16px}
-  footer .wrap{flex-direction:column;text-align:center}
-}
-</style>
+</script>
 </head>
 <body>
+
+<div class="lang-hint" id="lang-hint" hidden>This page is also available in English. <a href="/en/" data-setlang="en" hreflang="en">Switch to English →</a></div>
 
 <header class="hero">
   <div class="top">
     <div class="wrap">
-      <a class="brand" href="#"><img src="img/icon-64.png" alt="">Cargopolis</a>
-      <button class="lang" id="lang" type="button" aria-label="Change language">EN</button>
+      <a class="brand" href="/"><img src="/img/icon-64.png" alt="" width="38" height="38">Cargopolis</a>
+      <a class="lang" href="/en/" data-setlang="en" hreflang="en" lang="en">EN</a>
     </div>
   </div>
   <div class="wrap">
     <div class="hero-text">
-      <img class="logo" src="img/cargopolis-logo.png" alt="Cargopolis" width="1137" height="292">
-      <h1 data-i18n="tagline">Mahalleden dünyaya kargo imparatorluğunu kur!</h1>
-      <p class="lead" data-i18n="intro">Küçük bir şubeyle başla, kurye tut, paketleri zamanında teslim et. İlçe ilçe büyü; kamyonetler, tırlar, trenler, gemiler ve uçaklarla ağını dünyaya yay.</p>
-      <div class="stores" data-stores></div>
-      <p class="free" data-i18n="free">Ücretsiz oyna · Android ve iPhone</p>
+      <h1><img class="logo" src="/img/cargopolis-logo.png" alt="Cargopolis" width="1137" height="292"></h1>
+      <p class="tagline">Mahalleden dünyaya kargo imparatorluğunu kur!</p>
+      <p class="lead">Küçük bir şubeyle başla, kurye tut, paketleri zamanında teslim et. İlçe ilçe büyü; kamyonetler, tırlar, trenler, gemiler ve uçaklarla ağını dünyaya yay.</p>
+      <div class="stores">
+        <a class="store is-soon" data-store="play" href="https://play.google.com/store/apps/details?id=com.doktorbilisim.cargopolis">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+          <span><small>Şimdi indir</small><b>Google Play</b></span><em class="tag">Yakında</em>
+        </a>
+        <a class="store is-soon" data-store="ios" href="https://apps.apple.com/app/id6843441697">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Şimdi indir</small><b>App Store</b></span><em class="tag">Yakında</em>
+        </a>
+      </div>
+      <p class="free">Ücretsiz oyna · Android ve iPhone</p>
     </div>
-    <div class="phone"><img src="img/scene.jpg" alt="Cargopolis oyun ekranı" width="1080" height="2340"></div>
+    <div class="phone"><img src="/img/scene.jpg" alt="Cargopolis oyununun açılış ekranı: kargo şubesi, kuryeler ve şehir" width="1080" height="2340"></div>
   </div>
 </header>
 
@@ -135,29 +99,29 @@ footer a:hover{text-decoration:underline}
   <section>
     <div class="wrap">
       <div class="title">
-        <h2 data-i18n="f_title">Kargo patronu olmak böyle bir şey</h2>
-        <p data-i18n="f_sub">Her paket bir adım, her şube yeni bir başlangıç.</p>
+        <h2>Kargo patronu olmak böyle bir şey</h2>
+        <p>Her paket bir adım, her şube yeni bir başlangıç.</p>
       </div>
       <div class="cards">
         <article class="card">
-          <div class="art"><img src="img/art-bikes.png" alt="" loading="lazy"></div>
-          <h3 data-i18n="f1_t">Kuryelerini işe al</h3>
-          <p data-i18n="f1_d">Bisikletli ve motorlu kuryelerle mahallendeki paketleri dağıt, her teslimattan para kazan.</p>
+          <div class="art"><img src="/img/art-bikes.png" alt="Bisikletli kargo kuryeleri" loading="lazy"></div>
+          <h3>Kuryelerini işe al</h3>
+          <p>Bisikletli ve motorlu kuryelerle mahallendeki paketleri dağıt, her teslimattan para kazan.</p>
         </article>
         <article class="card">
-          <div class="art"><img src="img/art-branch.png" alt="" loading="lazy"></div>
-          <h3 data-i18n="f2_t">Şube aç, büyüt</h3>
-          <p data-i18n="f2_d">Her ilçeye bir şube kur. Binalarını yükselt, yeni araçlara ve daha büyük işlere yer aç.</p>
+          <div class="art"><img src="/img/art-branch.png" alt="Kargo şubesi binası, kuryeler ve kamyonetler" loading="lazy"></div>
+          <h3>Şube aç, büyüt</h3>
+          <p>Her ilçeye bir şube kur. Binalarını yükselt, yeni araçlara ve daha büyük işlere yer aç.</p>
         </article>
         <article class="card">
-          <div class="art"><img src="img/art-set-rail.png" alt="" loading="lazy"></div>
-          <h3 data-i18n="f3_t">Yollara ve raylara hükmet</h3>
-          <p data-i18n="f3_d">Tırlar ve trenlerle şehirleri birbirine bağla, uzun yolda daha çok kazan.</p>
+          <div class="art"><img src="/img/art-set-rail.png" alt="Kargo treni ve tır" loading="lazy"></div>
+          <h3>Yollara ve raylara hükmet</h3>
+          <p>Tırlar ve trenlerle şehirleri birbirine bağla, uzun yolda daha çok kazan.</p>
         </article>
         <article class="card">
-          <div class="art"><img src="img/art-set-sea.png" alt="" loading="lazy"></div>
-          <h3 data-i18n="f4_t">Denizleri ve gökleri aş</h3>
-          <p data-i18n="f4_d">Gemiler, uçaklar ve dronlarla dünyanın her yerine kargo taşı.</p>
+          <div class="art"><img src="/img/art-set-sea.png" alt="Konteyner gemisi ve liman vinci" loading="lazy"></div>
+          <h3>Denizleri ve gökleri aş</h3>
+          <p>Gemiler, uçaklar ve dronlarla dünyanın her yerine kargo taşı.</p>
         </article>
       </div>
     </div>
@@ -166,18 +130,54 @@ footer a:hover{text-decoration:underline}
   <section class="journey">
     <div class="wrap">
       <div class="title">
-        <h2 data-i18n="j_title">Mahalleden dünyaya</h2>
-        <p data-i18n="j_sub">Bir haritayı tamamla, bir üstüne geç.</p>
+        <h2>Mahalleden dünyaya</h2>
+        <p>Bir haritayı tamamla, bir üstüne geç.</p>
       </div>
-      <ol class="path" id="path"></ol>
+      <ol class="path">
+        <li><span class="chip">Mahalle</span></li><li class="arrow-li" aria-hidden="true"></li>
+        <li><span class="chip">İlçe</span></li><li class="arrow-li" aria-hidden="true"></li>
+        <li><span class="chip">Şehir</span></li><li class="arrow-li" aria-hidden="true"></li>
+        <li><span class="chip">Bölge</span></li><li class="arrow-li" aria-hidden="true"></li>
+        <li><span class="chip">Ülke</span></li><li class="arrow-li" aria-hidden="true"></li>
+        <li class="last"><span class="chip">Dünya</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="title"><h2>Sık sorulanlar</h2></div>
+      <div class="faq">
+        <details open>
+          <summary>Cargopolis nasıl bir oyun?</summary>
+          <p>Cargopolis, kendi kargo şirketini kurup büyüttüğün bir tycoon (işletme) oyunudur. Bir mahallede küçük bir şubeyle başlarsın; kurye tutar, paketleri teslim eder, kazandığınla yeni şubeler ve araçlar alırsın. Zamanla ağın ilçeden şehre, ülkeden dünyaya yayılır.</p>
+        </details>
+        <details>
+          <summary>Cargopolis ücretsiz mi?</summary>
+          <p>Evet. Oyunu ücretsiz indirip oynayabilirsin. İsteğe bağlı uygulama içi satın almalar ve ödüllü reklamlar var.</p>
+        </details>
+        <details>
+          <summary>Hangi cihazlarda oynanıyor, ne zaman çıkıyor?</summary>
+          <p>Android telefonlar için Google Play'de, iPhone için App Store'da çok yakında yayında olacak.</p>
+        </details>
+      </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="wrap">
-      <img class="icon" src="img/icon-180.png" alt="" width="112" height="112">
-      <h2 data-i18n="cta">Kargon yola çıkmaya hazır!</h2>
-      <div class="stores" data-stores></div>
+      <img class="icon" src="/img/icon-180.png" alt="Cargopolis uygulama simgesi" width="112" height="112">
+      <h2>Kargon yola çıkmaya hazır!</h2>
+      <div class="stores">
+        <a class="store is-soon" data-store="play" href="https://play.google.com/store/apps/details?id=com.doktorbilisim.cargopolis">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+          <span><small>Şimdi indir</small><b>Google Play</b></span><em class="tag">Yakında</em>
+        </a>
+        <a class="store is-soon" data-store="ios" href="https://apps.apple.com/app/id6843441697">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Şimdi indir</small><b>App Store</b></span><em class="tag">Yakında</em>
+        </a>
+      </div>
     </div>
   </section>
 </main>
@@ -186,105 +186,13 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <span>© 2026 Doktor Bilişim A.Ş.</span>
     <nav>
-      <a href="https://akinbasaran.github.io/cargopolis-privacy/" data-i18n="privacy">Gizlilik Politikası</a>
-      <a href="mailto:info@doktorbilisim.com.tr" data-i18n="contact">İletişim</a>
+      <a href="https://akinbasaran.github.io/cargopolis-privacy/">Gizlilik Politikası</a>
+      <a href="mailto:info@doktorbilisim.com.tr">İletişim</a>
+      <a href="/en/" data-setlang="en" hreflang="en" lang="en">English</a>
     </nav>
   </div>
 </footer>
 
-<script>
-// Oyun mağazada herkese açılınca ilgili değeri true yap: buton "Yakında" yerine mağazaya gider.
-var LIVE = { play: false, ios: false };
-var LINKS = {
-  play: "https://play.google.com/store/apps/details?id=com.doktorbilisim.cargopolis",
-  ios: "https://apps.apple.com/app/id6843441697"
-};
-var ICONS = {
-  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>',
-  ios: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>'
-};
-var T = {
-  tr: {
-    title: "Cargopolis — Mahalleden dünyaya kargo imparatorluğunu kur",
-    tagline: "Mahalleden dünyaya kargo imparatorluğunu kur!",
-    intro: "Küçük bir şubeyle başla, kurye tut, paketleri zamanında teslim et. İlçe ilçe büyü; kamyonetler, tırlar, trenler, gemiler ve uçaklarla ağını dünyaya yay.",
-    free: "Ücretsiz oyna · Android ve iPhone",
-    play_top: "Şimdi indir", ios_top: "Şimdi indir", soon: "Yakında",
-    f_title: "Kargo patronu olmak böyle bir şey",
-    f_sub: "Her paket bir adım, her şube yeni bir başlangıç.",
-    f1_t: "Kuryelerini işe al", f1_d: "Bisikletli ve motorlu kuryelerle mahallendeki paketleri dağıt, her teslimattan para kazan.",
-    f2_t: "Şube aç, büyüt", f2_d: "Her ilçeye bir şube kur. Binalarını yükselt, yeni araçlara ve daha büyük işlere yer aç.",
-    f3_t: "Yollara ve raylara hükmet", f3_d: "Tırlar ve trenlerle şehirleri birbirine bağla, uzun yolda daha çok kazan.",
-    f4_t: "Denizleri ve gökleri aş", f4_d: "Gemiler, uçaklar ve dronlarla dünyanın her yerine kargo taşı.",
-    j_title: "Mahalleden dünyaya", j_sub: "Bir haritayı tamamla, bir üstüne geç.",
-    steps: ["Mahalle", "İlçe", "Şehir", "Bölge", "Ülke", "Dünya"],
-    cta: "Kargon yola çıkmaya hazır!",
-    privacy: "Gizlilik Politikası", contact: "İletişim",
-    phone_alt: "Cargopolis oyun ekranı", other: "EN"
-  },
-  en: {
-    title: "Cargopolis — Build your cargo empire, from one street to the world",
-    tagline: "Build your cargo empire, from one street to the whole world!",
-    intro: "Start with a tiny branch, hire couriers and deliver on time. Grow district by district, then spread your network across the globe with vans, trucks, trains, ships and planes.",
-    free: "Free to play · Android & iPhone",
-    play_top: "GET IT ON", ios_top: "Download on the", soon: "Soon",
-    f_title: "What it takes to be a cargo boss",
-    f_sub: "Every parcel is a step, every branch a fresh start.",
-    f1_t: "Hire your couriers", f1_d: "Bike and scooter couriers deliver parcels around your neighborhood, and every drop pays.",
-    f2_t: "Open branches, grow", f2_d: "Set up a branch in every district. Upgrade your buildings to make room for new vehicles and bigger jobs.",
-    f3_t: "Rule the roads and rails", f3_d: "Link cities with trucks and trains, and earn more on the long haul.",
-    f4_t: "Cross seas and skies", f4_d: "Ship cargo anywhere in the world by boat, plane and drone.",
-    j_title: "From your street to the world", j_sub: "Finish one map, then step up to the next.",
-    steps: ["Neighborhood", "District", "City", "Region", "Country", "World"],
-    cta: "Your cargo is ready to roll!",
-    privacy: "Privacy Policy", contact: "Contact",
-    phone_alt: "Cargopolis game screen", other: "TR"
-  }
-};
-var ARROW = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg>';
-
-function storeButton(kind, t) {
-  var name = kind === "play" ? "Google Play" : "App Store";
-  var top = kind === "play" ? t.play_top : t.ios_top;
-  var live = LIVE[kind];
-  var a = document.createElement(live ? "a" : "span");
-  a.className = "store" + (live ? "" : " is-soon");
-  if (live) { a.href = LINKS[kind]; a.target = "_blank"; a.rel = "noopener"; }
-  else { a.setAttribute("aria-disabled", "true"); }
-  a.innerHTML = ICONS[kind] + "<span><small>" + top + "</small><b>" + name + "</b></span><em class=\"tag\">" + t.soon + "</em>";
-  return a;
-}
-
-function render(lang) {
-  var t = T[lang];
-  document.documentElement.lang = lang;
-  document.title = t.title;
-  document.querySelectorAll("[data-i18n]").forEach(function (el) {
-    var k = el.getAttribute("data-i18n");
-    if (t[k]) el.textContent = t[k];
-  });
-  document.querySelectorAll("[data-stores]").forEach(function (box) {
-    box.innerHTML = "";
-    box.appendChild(storeButton("play", t));
-    box.appendChild(storeButton("ios", t));
-  });
-  document.getElementById("path").innerHTML = t.steps.map(function (s, i) {
-    var last = i === t.steps.length - 1;
-    return '<li' + (last ? ' class="last"' : '') + '><span class="chip">' + s + '</span></li>' + (last ? '' : '<li aria-hidden="true">' + ARROW + '</li>');
-  }).join("");
-  document.querySelector(".phone img").alt = t.phone_alt;
-  document.getElementById("lang").textContent = t.other;
-  try { localStorage.setItem("lang", lang); } catch (e) {}
-}
-
-var q = new URLSearchParams(location.search).get("lang");
-var saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
-var lang = (q === "tr" || q === "en") ? q : (saved || ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"));
-render(lang);
-document.getElementById("lang").addEventListener("click", function () {
-  lang = lang === "tr" ? "en" : "tr";
-  render(lang);
-});
-</script>
+<script src="/site.js"></script>
 </body>
 </html>
