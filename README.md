@@ -26,6 +26,11 @@ Cargopolis oyununun tanıtım sitesi. GitHub Pages'te yayınlanıyor; `main` dal
 - Sayfa eklenir ya da çıkarılırsa `sitemap.xml` güncellenmeli. İçerik değişince `lastmod` tarihi de güncellenmeli.
 - Paylaşım görseli `img/og-image.jpg` (1200x630). Oyunun açılış görseli `assets/splash/scene.jpg` kırpılarak yapıldı.
 
+## Reklam (app-ads.txt)
+
+- Kökteki `app-ads.txt`, oyunun reklamlarını hangi AdMob hesabının satabileceğini söyler. AdMob bu dosyayı mağaza sayfalarındaki geliştirici web sitesinde (bu site) arar; dosya yoksa reklam sınırlı gösterilir.
+- Şu an Akın'ın şahsi AdMob hesabı yazılı (`pub-9362180974079066`, 6.12.2026, sahibinin kararı). Reklamlar şirket hesabına taşınırsa bu satır şirketin yayıncı kimliğiyle değiştirilir.
+
 ## Kaynaklar
 
 - Görseller ve yazı tipi `cargo-tycoon/assets` klasöründen kopyalandı.
