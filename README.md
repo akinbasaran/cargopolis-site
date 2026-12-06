@@ -8,6 +8,7 @@ Cargopolis oyununun tanıtım sitesi. GitHub Pages'te yayınlanıyor; `main` dal
 - `en/index.html`: İngilizce sayfa (`/en/`).
 - İki sayfanın metinleri ayrı ayrı yazıldı. Birinde bir metni değiştirirsen diğerinde de değiştir.
 - Ortak tasarım `style.css`, ortak davranış `site.js` dosyasında.
+- `hesap-sil/index.html` (`/hesap-sil/`) ve `en/delete-account/index.html` (`/en/delete-account/`): oyundaki hesabın ve e-postanın nasıl silineceği (6.12.2026). Google Play'in "hesap silme" bağlantısı ve Apple'ın hesap silme kuralı için. Oyundaki "Hesabımı sil" akışı ya da silinen veriler değişirse burası da değişir.
 - Tarayıcı dili Türkçe değilse Türkçe sayfanın üstünde İngilizce sayfayı öneren bir şerit çıkar. Kullanıcı başka sayfaya yönlendirilmez, çünkü Google'ın iki sayfayı da görebilmesi gerekiyor.
 
 ## Oyun mağazalara çıkınca

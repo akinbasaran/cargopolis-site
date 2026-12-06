@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cargopolisgame.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cargopolisgame.com/en/"/>
   </url>
+  <url>
+    <loc>https://cargopolisgame.com/hesap-sil/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cargopolisgame.com/hesap-sil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cargopolisgame.com/en/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cargopolisgame.com/en/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://cargopolisgame.com/en/delete-account/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://cargopolisgame.com/hesap-sil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cargopolisgame.com/en/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cargopolisgame.com/en/delete-account/"/>
+  </url>
 </urlset>

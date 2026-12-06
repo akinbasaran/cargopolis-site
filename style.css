@@ -79,9 +79,24 @@ section{padding:84px 0}
 
 footer{background:var(--navy);color:#c9d6ea;font-size:14.5px;padding:28px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:20px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
 footer a{color:#fff;text-decoration:none}
 footer a:hover{text-decoration:underline}
+
+/* text pages (account deletion) */
+.page-top{background:linear-gradient(180deg,#1868c9,#2a86e0)}
+.page-top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.doc{max-width:760px;margin:0 auto;padding:44px 20px 72px}
+.doc h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px}
+.doc h2{font-size:clamp(21px,2.4vw,25px);line-height:1.25;margin:38px 0 10px}
+.doc p,.doc li{font-size:16.5px}
+.doc .lead-doc{font-size:18px}
+.doc .note{color:var(--muted)}
+.doc ul,.doc ol{padding-left:22px}
+.doc li{margin:6px 0}
+.doc .steps{background:#fff;border:3px solid var(--navy);border-radius:18px;padding:16px 22px 16px 44px;box-shadow:0 6px 0 rgba(29,42,61,.12)}
+.doc a{color:var(--sky-d);font-weight:600}
+.doc code{background:#fff;border:1px solid #c9d6ea;border-radius:6px;padding:1px 6px;font-size:.92em;white-space:nowrap}
 
 @media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:820px){
