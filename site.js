@@ -1,6 +1,6 @@
 // Mağaza düğmeleri. false: "Yakında", bağlantı kapalı. "pre": ön kayıt (Play) ya da ön sipariş (App Store)
 // açık; düğme mağazaya gider, etikette data-pre yazar. true: oyun herkese açık, etiket kalkar.
-var LIVE = { play: false, ios: false };
+var LIVE = { play: "pre", ios: "pre" };
 
 document.querySelectorAll("[data-store]").forEach(function (a) {
   var state = LIVE[a.getAttribute("data-store")];

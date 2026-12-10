@@ -20,7 +20,7 @@ Cargopolis oyununun tanıtım sitesi. GitHub Pages'te yayınlanıyor; `main` dal
 - `"pre"`: mağaza sayfası açıldı ama oyun çıkmadı (Play ön kayıt, App Store ön sipariş). Düğme mağazaya gider, etikette "Ön kayıt" / "Ön sipariş" yazar (bağlantının `data-pre` değeri).
 - `true`: oyun herkese açık; etiket kalkar.
 
-İki mağaza da 10.12.2026 sabahı incelemeye gitti; sayfalar o gün 404 veriyordu. Sayfa açılınca ilgili değer `"pre"` yapılır.
+İki mağaza da 10.12.2026 sabahı incelemeye gitti; sayfalar o gün 404 veriyordu. 10.12: sahibinin isteğiyle ikisi de `"pre"` yapıldı (Play sayfası açıktı, App Store sayfası incelemeden sonra açılır). Oyun çıkınca `true`.
 
 ## Arama motorları (SEO)
 
