@@ -13,7 +13,13 @@ Cargopolis oyununun tanıtım sitesi. GitHub Pages'te yayınlanıyor; `main` dal
 
 ## Oyun mağazalara çıkınca
 
-`site.js` içindeki `LIVE = { play: false, ios: false }` değerlerini `true` yap. "Yakında" etiketi kalkar ve düğmeler Google Play'e ve App Store'a gider.
+`site.js` içindeki `LIVE = { play: false, ios: false }` değerleri:
+
+- `false`: "Yakında" etiketi, bağlantı kapalı.
+- `"pre"`: mağaza sayfası açıldı ama oyun çıkmadı (Play ön kayıt, App Store ön sipariş). Düğme mağazaya gider, etikette "Ön kayıt" / "Ön sipariş" yazar (bağlantının `data-pre` değeri).
+- `true`: oyun herkese açık; etiket kalkar.
+
+İki mağaza da 10.12.2026 sabahı incelemeye gitti; sayfalar o gün 404 veriyordu. Sayfa açılınca ilgili değer `"pre"` yapılır.
 
 ## Arama motorları (SEO)
 

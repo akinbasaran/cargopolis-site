@@ -45,7 +45,7 @@ a{color:inherit}
 .store small{font-size:12px;letter-spacing:.4px;opacity:.9}
 .store b{font-size:22px}
 .store .tag{position:absolute;top:-11px;right:-8px;background:var(--gold);color:var(--navy);font:800 11px/1 system-ui,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.5px;padding:5px 8px;border-radius:999px;border:2px solid var(--navy);display:none}
-.store.is-soon .tag{display:block}
+.store.is-soon .tag,.store.is-pre .tag{display:block}
 .store.is-soon:not([href]){cursor:default;opacity:.92}
 .store.is-soon:not([href]):hover{transform:none;box-shadow:0 5px 0 rgba(0,0,0,.35)}
 

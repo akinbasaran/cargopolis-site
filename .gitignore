@@ -1,0 +1,9 @@
+# Secrets never tracked (10.12 security scan)
+.env
+.env.*
+*.p8
+*.p12
+*.jks
+*.keystore
+*.pem
+*service-account*.json

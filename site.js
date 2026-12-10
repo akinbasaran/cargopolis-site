@@ -1,11 +1,20 @@
-// Oyun mağazada herkese açılınca ilgili değeri true yap: "Yakında" etiketi kalkar, düğme mağazaya gider.
+// Mağaza düğmeleri. false: "Yakında", bağlantı kapalı. "pre": ön kayıt (Play) ya da ön sipariş (App Store)
+// açık; düğme mağazaya gider, etikette data-pre yazar. true: oyun herkese açık, etiket kalkar.
 var LIVE = { play: false, ios: false };
 
 document.querySelectorAll("[data-store]").forEach(function (a) {
-  if (LIVE[a.getAttribute("data-store")]) {
+  var state = LIVE[a.getAttribute("data-store")];
+  if (state) {
     a.classList.remove("is-soon");
     a.target = "_blank";
     a.rel = "noopener";
+    if (state === "pre") {
+      a.classList.add("is-pre");
+      var tag = a.querySelector(".tag");
+      if (tag) tag.textContent = a.getAttribute("data-pre");
+      var small = a.querySelector("small");
+      if (small) small.textContent = a.getAttribute("data-pre-small");
+    }
   } else {
     a.removeAttribute("href");
     a.setAttribute("aria-disabled", "true");
