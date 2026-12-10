@@ -110,6 +110,11 @@ footer a:hover{text-decoration:underline}
 }
 @media (max-width:520px){
   .cards{grid-template-columns:1fr}
+  .card{display:grid;grid-template-columns:96px 1fr;column-gap:14px;align-items:center;padding:16px 16px 18px}
+  .card .art{grid-row:span 2;height:96px;margin:0}
+  .card .art img{max-height:96px}
+  .card h3{font-size:19px;margin:0 0 4px;align-self:end}
+  .card p{font-size:15px;align-self:start}
   .store{min-width:0;flex:1 1 100%;justify-content:center}
   .path li.arrow-li{display:none}
   .chip{font-size:17px;padding:8px 16px}

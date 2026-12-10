@@ -24,6 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/gallery.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "alternateName": ["Cargopolis: Cargo Tycoon", "Cargopolis: Kargo Şirketi"],
       "url": "https://cargopolisgame.com/en/",
       "image": "https://cargopolisgame.com/img/og-image.jpg",
+      "screenshot": ["https://cargopolisgame.com/img/shots/en/full/1.jpg", "https://cargopolisgame.com/img/shots/en/full/2.jpg", "https://cargopolisgame.com/img/shots/en/full/3.jpg", "https://cargopolisgame.com/img/shots/en/full/4.jpg", "https://cargopolisgame.com/img/shots/en/full/5.jpg", "https://cargopolisgame.com/img/shots/en/full/6.jpg", "https://cargopolisgame.com/img/shots/en/full/7.jpg", "https://cargopolisgame.com/img/shots/en/full/8.jpg"],
       "description": "Start with a tiny branch, hire couriers and open new branches, then spread your cargo empire across the world with trucks, trains, ships and planes.",
       "genre": ["Simulation", "Tycoon"],
       "gamePlatform": ["Android", "iOS"],
@@ -94,6 +96,30 @@
 </header>
 
 <main>
+  <section class="shots" id="screenshots">
+    <div class="wrap">
+      <div class="title">
+        <h2>Screenshots</h2>
+        <p>Couriers, trains, drones and ships: here is what waits for you in Cargopolis.</p>
+      </div>
+      <div class="shots-strip">
+        <button type="button" class="shots-nav prev" aria-label="Previous screenshots">‹</button>
+        <ul class="shots-track" aria-label="Cargopolis screenshots">
+          <li><button type="button" class="shot" aria-label="Screenshot 1: From corner courier to global giant" data-full="/img/shots/en/full/1.jpg"><img src="/img/shots/en/1.jpg" alt="From corner courier to global giant" width="540" height="960" loading="eager" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 2: Poke your couriers, speed up deliveries" data-full="/img/shots/en/full/2.jpg"><img src="/img/shots/en/2.jpg" alt="Poke your couriers, speed up deliveries" width="540" height="960" loading="eager" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 3: Load the train yourself, wagon by wagon" data-full="/img/shots/en/full/3.jpg"><img src="/img/shots/en/3.jpg" alt="Load the train yourself, wagon by wagon" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 4: From vans to lorries, grow your fleet" data-full="/img/shots/en/full/4.jpg"><img src="/img/shots/en/4.jpg" alt="From vans to lorries, grow your fleet" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 5: Build a drone fleet, deliver from the sky" data-full="/img/shots/en/full/5.jpg"><img src="/img/shots/en/5.jpg" alt="Build a drone fleet, deliver from the sky" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 6: By air and sea, reach every continent" data-full="/img/shots/en/full/6.jpg"><img src="/img/shots/en/6.jpg" alt="By air and sea, reach every continent" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 7: Your couriers work while you sleep" data-full="/img/shots/en/full/7.jpg"><img src="/img/shots/en/7.jpg" alt="Your couriers work while you sleep" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Screenshot 8: Build your own logistics empire" data-full="/img/shots/en/full/8.jpg"><img src="/img/shots/en/8.jpg" alt="Build your own logistics empire" width="540" height="960" loading="lazy" decoding="async"></button></li>
+        </ul>
+        <button type="button" class="shots-nav next" aria-label="Next screenshots">›</button>
+      </div>
+      <p class="shots-hint">Tap a picture to see it bigger.</p>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="title">
@@ -192,6 +218,15 @@
   </div>
 </footer>
 
+<dialog class="viewer" id="viewer">
+  <img src="" alt="">
+  <button type="button" class="v-prev" aria-label="Previous">‹</button>
+  <button type="button" class="v-next" aria-label="Next">›</button>
+  <button type="button" class="v-close" aria-label="Close">✕</button>
+  <span class="v-count"></span>
+</dialog>
+
 <script src="/site.js"></script>
+<script src="/gallery.js"></script>
 </body>
 </html>

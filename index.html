@@ -24,6 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/gallery.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "alternateName": ["Cargopolis: Kargo Şirketi", "Cargopolis: Cargo Tycoon"],
       "url": "https://cargopolisgame.com/",
       "image": "https://cargopolisgame.com/img/og-image.jpg",
+      "screenshot": ["https://cargopolisgame.com/img/shots/tr/full/1.jpg", "https://cargopolisgame.com/img/shots/tr/full/2.jpg", "https://cargopolisgame.com/img/shots/tr/full/3.jpg", "https://cargopolisgame.com/img/shots/tr/full/4.jpg", "https://cargopolisgame.com/img/shots/tr/full/5.jpg", "https://cargopolisgame.com/img/shots/tr/full/6.jpg", "https://cargopolisgame.com/img/shots/tr/full/7.jpg", "https://cargopolisgame.com/img/shots/tr/full/8.jpg"],
       "description": "Küçük bir kargo şubesiyle başla, kurye tut, şube aç; tırlar, trenler, gemiler ve uçaklarla kargo imparatorluğunu dünyaya yay.",
       "genre": ["Simülasyon", "Tycoon"],
       "gamePlatform": ["Android", "iOS"],
@@ -96,6 +98,30 @@
 </header>
 
 <main>
+  <section class="shots" id="ekran-goruntuleri">
+    <div class="wrap">
+      <div class="title">
+        <h2>Oyundan kareler</h2>
+        <p>Kuryeler, trenler, dronlar, gemiler: Cargopolis'te seni bekleyenler.</p>
+      </div>
+      <div class="shots-strip">
+        <button type="button" class="shots-nav prev" aria-label="Önceki görseller">‹</button>
+        <ul class="shots-track" aria-label="Cargopolis ekran görüntüleri">
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 1: Mahalle kargocusundan dünya devine" data-full="/img/shots/tr/full/1.jpg"><img src="/img/shots/tr/1.jpg" alt="Mahalle kargocusundan dünya devine" width="540" height="960" loading="eager" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 2: Kuryeleri dürt, teslimatı hızlandır" data-full="/img/shots/tr/full/2.jpg"><img src="/img/shots/tr/2.jpg" alt="Kuryeleri dürt, teslimatı hızlandır" width="540" height="960" loading="eager" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 3: Treni kendin yükle, vagon vagon" data-full="/img/shots/tr/full/3.jpg"><img src="/img/shots/tr/3.jpg" alt="Treni kendin yükle, vagon vagon" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 4: Kamyonetten tıra filonu büyüt" data-full="/img/shots/tr/full/4.jpg"><img src="/img/shots/tr/4.jpg" alt="Kamyonetten tıra filonu büyüt" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 5: Drone filosu kur, gökten teslim et" data-full="/img/shots/tr/full/5.jpg"><img src="/img/shots/tr/5.jpg" alt="Drone filosu kur, gökten teslim et" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 6: Uçak ve gemiyle kıtalara açıl" data-full="/img/shots/tr/full/6.jpg"><img src="/img/shots/tr/6.jpg" alt="Uçak ve gemiyle kıtalara açıl" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 7: Sen uyurken kuryeler çalışır" data-full="/img/shots/tr/full/7.jpg"><img src="/img/shots/tr/7.jpg" alt="Sen uyurken kuryeler çalışır" width="540" height="960" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" class="shot" aria-label="Ekran görüntüsü 8: Kendi lojistik imparatorluğunu kur" data-full="/img/shots/tr/full/8.jpg"><img src="/img/shots/tr/8.jpg" alt="Kendi lojistik imparatorluğunu kur" width="540" height="960" loading="lazy" decoding="async"></button></li>
+        </ul>
+        <button type="button" class="shots-nav next" aria-label="Sonraki görseller">›</button>
+      </div>
+      <p class="shots-hint">Büyütmek için bir görsele dokun.</p>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="title">
@@ -194,6 +220,15 @@
   </div>
 </footer>
 
+<dialog class="viewer" id="viewer">
+  <img src="" alt="">
+  <button type="button" class="v-prev" aria-label="Önceki">‹</button>
+  <button type="button" class="v-next" aria-label="Sonraki">›</button>
+  <button type="button" class="v-close" aria-label="Kapat">✕</button>
+  <span class="v-count"></span>
+</dialog>
+
 <script src="/site.js"></script>
+<script src="/gallery.js"></script>
 </body>
 </html>
